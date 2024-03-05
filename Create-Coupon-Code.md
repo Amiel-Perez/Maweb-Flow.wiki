@@ -24,4 +24,4 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
 
 # Steps: 
-1. Check  if the site exists on Maweb  to Migrate Table
+1. Check  if the site exists on Airtable **Maweb to Migrate **Table
