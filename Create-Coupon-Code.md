@@ -6,7 +6,8 @@
 # Postman
 * Endpoint
 * Notes: replace the  green text using clients Sitename
-```curl
+
+```
 curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \  
 --header 'Authorization: Basic bWF3ZWJjZW50ZXJzOmx6N2E4ajFON21lcWNHajg=' \  
 --header 'Content-Type: application/json' \  
@@ -18,4 +19,4 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
     "duration": "once",  
     "max_redemptions": 1,  
     "siteName": "3215146e"  
-}```
+}
