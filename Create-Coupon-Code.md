@@ -20,3 +20,6 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
     "max_redemptions": 1,  
     "siteName": "3215146e"  
 }
+
+# Steps: 
+1. Check  if the site is existed on Maweb  to Migrate Table
