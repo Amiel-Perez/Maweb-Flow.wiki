@@ -9,12 +9,12 @@
 # Legacy to All Access
 
 
-# Same WCO Account Member to Member 
+# WCO Account Member to Member 
 ### Published Site
 * Step 1: Cancel Subscription on Stripe(to unpublished the site and  remove the subscription to the current owner)
 * Step 2: Remove Site Permission and remove Data node in the console from current site owner
 * Step 3: Migrate The Site
 
-# WCO member to other WCO Member
+# WCO member to WCO Member
 
 
