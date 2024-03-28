@@ -18,6 +18,8 @@
 * Step 1: Cancel Subscription on Stripe(to unpublished the site and  remove the subscription to the current owner)
 * Step 2: Remove Site Permission and remove Data node in the console from current site owner
 * Step 3: Migrate the site and create site coupon
+### Published Site
+* Step 1: Do the Assign Site feature in the dashboard
 
 # WCO member to WCO Member
 * Step 1: Remove Site Permission on Both Current WCO and Member
