@@ -7,14 +7,21 @@
 * PWD: Developer123!
 
 # Legacy to All Access
-
+* Step 1: Open Airtable, go to Migration Table and replace the existing Member UUID and Site Name fields and empty the Site Permissions, Details and Migration Status fields. Set Plan Type: A1802 and Site Type: advance. 
+* Step 2: Go to https://www.webcenter.tech/sysadmin/ and validate partner UID(WCO UID:), and migrate the site/s. Site Permissions, Details and Migration Status fields will automatically populated after migrations.
+* Step 3: Go to Airtable Maweb  to Migrate table(Admin View) and add the new records
+* Step 4: Copy these fields from on Migration table and paste to to Maweb to Migrate table(Admin View)
+* Step 5: Add details on the following fields, set memberEmaiPlaceHolder and memberUUIDPlaceholder fields to N/A if no details provided.
 
 # WCO Account Member to Member 
 ### Published Site
 * Step 1: Cancel Subscription on Stripe(to unpublished the site and  remove the subscription to the current owner)
 * Step 2: Remove Site Permission and remove Data node in the console from current site owner
-* Step 3: Migrate The Site
+* Step 3: Migrate the site and create site coupon
 
 # WCO member to WCO Member
+* Step 1: Remove Site Permission on Both Current WCO and Member
+* Step 2: Delete the Site node on the console from the current member
+* Step 3: Migrate the site and create site coupon
 
 
