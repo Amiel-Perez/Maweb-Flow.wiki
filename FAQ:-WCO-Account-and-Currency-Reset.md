@@ -5,13 +5,22 @@
 
 ## Steps
 * Backup Database
-* Disable WCO Account: https://prnt.sc/ED3w039_1Yv_
-* Remove default currency: https://prnt.sc/wV7WvhcWHkRR
+* Disable WCO Account, set accountStatus to "0"
+
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset1.JPG)
+
+* Remove default currency
+
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset2.JPG)
+
 * Remove products (Stripe/Firebase Node)
-   * Search client name: https://prnt.sc/bXV0ALFBFv7U on stripe  https://prnt.sc/S9gkks4sb1qU and delete all the products https://prnt.sc/R8UiPWon2SHh
-   * If products can't be deleted https://prnt.sc/fAyAhL26NCzm
-     * Archive products https://prnt.sc/WgTC-lilPnuQ
-* Enable WCO Account
+   * Get client name on console and Search on stripe then delete all the products
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset3.JPG)
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset4.JPG)
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset5.JPG)
+
+* Enable WCO Account, set accountStatus to "1"
 * Relogin WCO Account
 * Reload Site
 
@@ -29,6 +38,8 @@
    * Delete Authentication to avoid login https://prnt.sc/09BGoOeoJInN,  https://prnt.sc/GYDxGt4CK3hG
    * Delete WCO account nodes on firebase https://prnt.sc/38AzUutO3RwO
 * Remove all activated products – Stripe & Firebase
+   * If products can't be deleted https://prnt.sc/fAyAhL26NCzm
+     * Archive products https://prnt.sc/WgTC-lilPnuQ
 * Delete Stripe Account - https://prnt.sc/N6pFLkp1xnu3
 * Re-create WCO – Postman
 * Wait for the referral code from the client after activating their products
