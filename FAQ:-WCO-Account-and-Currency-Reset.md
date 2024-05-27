@@ -7,7 +7,7 @@
 * Backup Database
 * Disable WCO Account, set accountStatus to "0"
 
-![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset1.JPG)
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset7.JPG)
 
 * Remove default currency
 
@@ -28,9 +28,13 @@
 
 ## Steps
 * Backup Database - Firebase
-   * https://prnt.sc/q0CktLKE4PaN
-* Disable WCO Account - Firebase
-   * https://prnt.sc/UpM-VbIiLnJE
+
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset6.JPG)
+
+* Disable WCO Account, set accountStatus to "0"
+
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset7.JPG)
+
 * Cancel Active Subscription - Stripe
 * Make sure to add this data to the subs metadata (cancelled_by : "EDITOR")
 * Refund subscription fee (if qualified)
