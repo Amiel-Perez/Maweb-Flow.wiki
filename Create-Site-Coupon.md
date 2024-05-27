@@ -27,4 +27,4 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
    * If yes and have coupon code already, delete the following fields https://prnt.sc/q_xpqRcjMy7d  and Add suffix on site name if already exist
    * If not exist, create a new fields and add the site name https://prnt.sc/PjPq4tKQlH9Z, and do  step 2 and 3
 * Get Site ID, and use as parameter on Postman Endpoint
-* Post on Repo, and it will automatically add on Airtable 
+* Run the postman, and it will automatically add on Airtable 
