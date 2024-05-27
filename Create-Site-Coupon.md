@@ -7,7 +7,7 @@
 * Endpoint
 * Notes: replace the  green text using clients Sitename
 
-```curl
+```php
 curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \  
 --header 'Authorization: Basic bWF3ZWJjZW50ZXJzOmx6N2E4ajFON21lcWNHajg=' \  
 --header 'Content-Type: application/json' \  
