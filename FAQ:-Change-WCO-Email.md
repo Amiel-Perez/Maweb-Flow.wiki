@@ -1,0 +1,6 @@
+## Requirements
+* WCO UID
+
+## Steps
+* The only thing we can do to have different emails is to create a new account. This is a limitation of our system. It is related to account management that has a complex structure that affects this feature. One more thing pa po ay kay maweb po ang process ng mga new wco account stuffs, so sa maweb po ang start ulit ng process nito if ever po na gagawa ng bagong account.
+* Mag babayad ulit sa new account pero kung aware naman ang maweb ay di na nila ibibill yun
