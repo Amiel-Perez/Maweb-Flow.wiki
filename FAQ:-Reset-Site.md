@@ -4,6 +4,6 @@
 * SiteID
 
 ## Steps
-* Reset Site (Postman)
-* Get Site Details
-* Update Site Details
+* Reset Site (Postman-DUDA API)
+* Get Site Details (Postman-DUDA API)
+* Update Site Details (Postman-DUDA API)
