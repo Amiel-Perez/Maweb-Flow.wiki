@@ -67,7 +67,7 @@
    * Set initial password
    * Site Migration (If there are sites)
    * Backup and Delete WCO data in WCO Airtable (WCO Accounts Table)
-   * Retain the creation date(You can get this on your Firebase backup)
+   * Retain the creation date
 
 
 
