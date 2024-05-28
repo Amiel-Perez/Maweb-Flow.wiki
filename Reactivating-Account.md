@@ -4,7 +4,7 @@
 ## Curl
 ```php
 curl --location 'https://www.webcenter.tech/modulesrc/php/webhook-wco-membership.php' \
---header 'Authorization: Basic bWF3ZWJjZW50ZXJzOmx6N2E4ajFON21lcWNHajg=' \
+--header 'Authorization: Basic API-KEY' \
 --header 'Content-Type: application/json' \
 --data-raw '{
     "type": "succeeded_payments",
