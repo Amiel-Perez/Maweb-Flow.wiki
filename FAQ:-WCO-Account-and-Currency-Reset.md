@@ -38,13 +38,28 @@
 * Cancel Active Subscription - Stripe
 * Make sure to add this data to the subs metadata (cancelled_by : "EDITOR")
 * Refund subscription fee (if qualified)
-* Remove all accounts associated with WCO – Firebase
-   * Delete Authentication to avoid login https://prnt.sc/09BGoOeoJInN,  https://prnt.sc/GYDxGt4CK3hG
-   * Delete WCO account nodes on firebase https://prnt.sc/38AzUutO3RwO
+* Remove all accounts/clients associated with WCO – Firebase
+   * Delete Authentication to avoid login, get email on firebase client nodes and search on Firebase Auth then remove the account
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset9.JPG)
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset8.JPG)
+
+
+   * Delete WCO account nodes on Firebase
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset10.JPG)
+
+
 * Remove all activated products – Stripe & Firebase
-   * If products can't be deleted https://prnt.sc/fAyAhL26NCzm
-     * Archive products https://prnt.sc/WgTC-lilPnuQ
-* Delete Stripe Account - https://prnt.sc/N6pFLkp1xnu3
+   * If products can't be deleted, select Archive products
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset11.JPG)
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset12.JPG)
+
+* Delete WCO Stripe Account
+
+![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset13.JPG)
+
 * Re-create WCO – Postman
 * Wait for the referral code from the client after activating their products
 * Add Members Account through WCO referral link – All Access Site
