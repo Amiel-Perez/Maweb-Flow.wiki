@@ -7,7 +7,7 @@
 
 ```php
 curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
---header 'Authorization: Basic bWF3ZWJjZW50ZXJzOmx6N2E4ajFON21lcWNHajg=' \
+--header 'Authorization: Basic API-KEY' \
 --header 'Content-Type: application/json' \
 --data '{
     "action":"Create WCO Coupon",  
@@ -21,4 +21,7 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 ```
 
 ## Steps
-* Run the Curl on Postman and replace the Partners Distributor ID
+* Run the Curl on Postman and replace the Partners Distributor ID, if add new coupon to existing WCo add "-2", "-3" etc..
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-7.JPG)
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-8.JPG)
