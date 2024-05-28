@@ -4,7 +4,10 @@
 # Without Subscriptions or checkout session
 
 ## Steps
-* Backup Database
+* Backup Database - Firebase
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset6.JPG)
+
 * Disable WCO Account, set accountStatus to "0"
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset7.JPG)
