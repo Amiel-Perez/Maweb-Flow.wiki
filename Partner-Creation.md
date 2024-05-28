@@ -21,24 +21,21 @@
 
 ## Postman: 
 ```php
-curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \  
---header 'Authorization: Basic bWF3ZWJjZW50ZXJzOmx6N2E4ajFON21lcWNHajg=' \  
---header 'Content-Type: application/json' \  
---data '{  
-    "action": "Create Site Coupon",  
-    "name": "MA3215146e - Website Setup Fee",  
-    "id": "3215146e-MAWSF",  
-    "percent_off": 100,  
-    "duration": "once",  
-    "max_redemptions": 1,  
-    "siteName": "3215146e"  
-}   
+curl --location 'https://www.webcenter.tech/modulesrc/php/account-creation.php' \
+--header 'Authorization: Basic API-KEY' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "rep_id":"10380327",
+    "distributor_id":"893640318",
+    "first_name":"JENNY POH YING",
+    "last_name":"SIN",
+    "phone_number":"6582252511",
+    "email":"jennysin07@gmail.com",
+    "geo_country_id":"1",
+    "default_language":"en"
+}'   
 ```
 
 ## Steps
-* Check  if the site is existed on Maweb  to Migrate Table
-   * If yes and have coupon code already, delete the following fields https://prnt.sc/q_xpqRcjMy7d  and Add suffix on site name if already exist
-   * If not exist, create a new fields and add the site name https://prnt.sc/PjPq4tKQlH9Z, and do  step 2 and 3
-* Get Site ID, and use as parameter on Postman Endpoint 
-* Post on Repo, and it will automatically add on Airtable 
+* Run the Postman
 
