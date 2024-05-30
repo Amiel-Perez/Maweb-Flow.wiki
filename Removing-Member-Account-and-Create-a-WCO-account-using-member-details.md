@@ -8,6 +8,7 @@
 * Remove yung member account node [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
+* Ask for the payload and rerun via WCO account creation [POSTMAN]
 
 # With Sites
 ## Steps
@@ -21,3 +22,4 @@ Migrate the site
 * Remove yung member account node [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
+* Ask for the payload and rerun via WCO account creation [POSTMAN]
