@@ -1,0 +1,23 @@
+## Requirements
+* WCO UID
+* Member UID
+
+# Without Sites
+## Steps
+* Create backup [FIREBASE]
+* Remove yung member account node [FIREBASE]
+* Delete account in Authentication [FIREBASE]
+* Delete customer [STRIPE]
+
+# With Sites
+## Steps
+* Create backup [FIREBASE]
+* Check if Site is PUBLISHED
+   * If yes
+   * If No
+      * Remove Site Permission on both WCO and Member
+      * Do [https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-Migration](Site Transfer Migration) once the partner created and has member approve by the partner
+Migrate the site
+* Remove yung member account node [FIREBASE]
+* Delete account in Authentication [FIREBASE]
+* Delete customer [STRIPE]
