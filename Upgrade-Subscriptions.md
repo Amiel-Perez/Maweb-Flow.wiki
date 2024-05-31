@@ -44,11 +44,25 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
 ## Steps
 * Fill out the body using clients and subscription info and run in the postman
+
+## Fields
 * "userUID": memberUID
 * "site_name": "07f15f58"
-* "product_code": Code: init.php[Target: https://prnt.sc/eIYo7DWFOdRk],
-* "product_name": Code: products.js [Target: https://prnt.sc/xzfIM4lXUStX],
+* "product_code": Code: init.php[Target],
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-40.JPG)
+
+* "product_name": Code: products.js [Target],
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-41.JPG)
+
 * "external_uid": WCO UID,
-* "subscription_id": Stripe[Current: https://prnt.sc/kl9ZqZj_0l9e],
-* "pricingID": Firebase [Target: https://prnt.sc/6XDd1Fr_9749]
+* "subscription_id": Stripe[Current],
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-42.JPG)
+
+* "pricingID": Firebase [Target]
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-43.JPG)
+
 * "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Fixed]
