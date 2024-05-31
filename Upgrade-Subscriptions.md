@@ -45,8 +45,8 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-42.JPG)
 
-* "pricingID": Firebase [Target]
-   * Can be found WCO product list
-      ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-43.JPG)
+* "pricingID": Firebase: WCO Product List [Target]
+
+   ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-43.JPG)
 
 * "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Fixed]
