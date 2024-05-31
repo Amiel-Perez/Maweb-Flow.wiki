@@ -44,3 +44,11 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
 ## Steps
 * Fill out the body using clients and subscription info and run in the postman
+* "userUID": memberUID
+* "site_name": "07f15f58"
+* "product_code": Code: init.php[Target: https://prnt.sc/eIYo7DWFOdRk],
+* "product_name": Code: products.js [Target: https://prnt.sc/xzfIM4lXUStX],
+* "external_uid": WCO UID,
+* "subscription_id": Stripe[Current: https://prnt.sc/kl9ZqZj_0l9e],
+* "pricingID": Firebase [Target: https://prnt.sc/6XDd1Fr_9749]
+* "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Fixed]
