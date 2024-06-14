@@ -2,7 +2,7 @@
 * WCO UID
 
 ## Reason: 
-* all 12 products doest load yet and client refresh the site 
+* all 12 products doesnt load yet and client refresh the site 
 
 ## Steps
 * Check Products on Firebase if 12 products are existed https://prnt.sc/5-WzDkCbYInZ
