@@ -8,7 +8,7 @@
 
 # Legacy to All Access
 * Step 1: Open Airtable, go to Migration Table and replace the existing Member UUID and Site Name fields and empty the Site Permissions, Details and Migration Status fields. Set Plan Type: A1802 and Site Type: advance. 
-* Step 2: Go to https://www.webcenter.tech/sysadmin/ and validate partner UID(WCO UID:), and migrate the site/s. Site Permissions, Details and Migration Status fields will automatically populated after migrations.
+* Step 2: Go to https://www.webcenter.tech/tools/migration.html and validate partner UID(WCO UID:), and migrate the site/s. Site Permissions, Details and Migration Status fields will automatically populated after migrations.
 * Step 3: Go to Airtable Maweb  to Migrate table(Admin View) and add the new records
 * Step 4: Copy these fields from on Migration table and paste to to Maweb to Migrate table(Admin View)
 * Step 5: Add details on the following fields, set memberEmaiPlaceHolder and memberUUIDPlaceholder fields to N/A if no details provided.
