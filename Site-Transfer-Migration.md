@@ -3,7 +3,7 @@
 * Member UID
 
 ### Application
-* Webcenter: https://www.webcenter.tech/sysadmin/ 
+* Webcenter: https://www.webcenter.tech/tools/migration.html
 * PWD: Developer123!
 
 # Legacy to All Access
