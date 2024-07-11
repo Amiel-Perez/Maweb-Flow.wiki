@@ -13,5 +13,5 @@ Issues:
 
 **Steps:**
 * Create backup
-* Reset products
+* Delete products on console and Stripe
 * Submit
