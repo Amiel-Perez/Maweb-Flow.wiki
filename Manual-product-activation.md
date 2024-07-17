@@ -14,4 +14,5 @@ Issues:
 **Steps:**
 * Create backup
 * Delete products on console and Stripe
-* Submit
+* Visit this page https://exciting-clear-crab.ngrok-free.app/CamelDev/tcmlgit/wct-webcenter/project/tools/migration.html
+* Fill out the fields under WCO Product Activator and then submit
