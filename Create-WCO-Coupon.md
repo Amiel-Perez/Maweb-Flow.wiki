@@ -3,7 +3,7 @@
 
 # Postman
 * Endpoint
-* Notes: replace the  green text using clients Sitename
+* Notes: replace the  green text using clients distrubutor ID
 
 ```php
 curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
