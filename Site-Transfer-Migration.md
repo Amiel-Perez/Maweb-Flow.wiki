@@ -23,8 +23,8 @@
 
 ### Unpublished Site
 * Step 1: Do the Assign Site feature in the dashboard
-* ## Manual site transfer (optional/requested)
-* * Follow steps 2-3 from WCO Account Member to Member > Published Site
+* #### Manual site transfer (optional/requested)
+ * Follow steps 2-3 from WCO Account Member to Member > Published Site
 
 ### Optional step
 * Create site coupon by following this [instruction](https://github.com/darrielmeralles/Maweb-Flow/wiki/Create-Site-Coupon)
