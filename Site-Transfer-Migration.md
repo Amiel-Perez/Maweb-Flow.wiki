@@ -18,7 +18,7 @@
 * Step 1: Cancel Subscription on Stripe(to unpublished the site and  remove the subscription to the current owner)
 * Step 2: Remove Site Permission and remove site node in the console from current site owner
 * Step 3: Migrate the site 
-* * Fill data on Migration Table
+* * Fill data on [Migration Table](https://airtable.com/appHYWCaSNnApMnTj/tblM4Xcdhyz0N3QF0/viwiXwAcaJgoaZgub?blocks=hide)
 * * Migrate site using this tool https://www.webcenter.tech/tools/migration.html
 
 ### Unpublished Site
@@ -27,7 +27,7 @@
 ** Follow steps 2-3 from WCO Account Member to Member > Published Site
 
 ### Optional step
-* Create site using this [tool](https://github.com/darrielmeralles/Maweb-Flow/wiki/Create-Site-Coupon)
+* Create site coupon by following this [instruction](https://github.com/darrielmeralles/Maweb-Flow/wiki/Create-Site-Coupon)
 
 
 
