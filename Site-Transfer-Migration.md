@@ -18,8 +18,8 @@
 * Step 1: Cancel Subscription on Stripe(to unpublished the site and  remove the subscription to the current owner)
 * Step 2: Remove Site Permission and remove site node in the console from current site owner
 * Step 3: Migrate the site 
-** Fill data on Migration Table
-** Migrate site using this tool https://www.webcenter.tech/tools/migration.html
+* * Fill data on Migration Table
+* * Migrate site using this tool https://www.webcenter.tech/tools/migration.html
 
 ### Unpublished Site
 * Step 1: Do the Assign Site feature in the dashboard
