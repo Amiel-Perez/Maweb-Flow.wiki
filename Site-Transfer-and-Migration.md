@@ -14,7 +14,7 @@
 * Step 4: Copy these fields from on Migration table and paste to to Maweb to Migrate table(Admin View)
 * Step 5: Add details on the following fields, set memberEmaiPlaceHolder and memberUUIDPlaceholder fields to N/A if no details provided.
 
-
+<br></br>
 # Site Transfer
 ## WCO Account Member to Member 
 ### Published Site
