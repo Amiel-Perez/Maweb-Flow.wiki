@@ -19,8 +19,8 @@
 ## WCO Account Member to Member 
 ### Published Site
 * Step 1: Cancel Subscription on Stripe to unpublished the site and  remove the subscription to the current owner
-* - In Firebase, get the subscription ID of member site owner
-* - In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
+ - In Firebase, get the subscription ID of member site owner
+ - In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
 * Step 2: Remove Site Permission and remove site node in the console from current site owner only
 * Step 3: Migrate the site 
 * * Fill data on [Migration Table](https://airtable.com/appHYWCaSNnApMnTj/tblM4Xcdhyz0N3QF0/viwiXwAcaJgoaZgub?blocks=hide)
