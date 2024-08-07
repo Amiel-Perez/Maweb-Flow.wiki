@@ -1,3 +1,5 @@
+[DEPRECATED] Follow the instruction for Site Transfer of WCO Account Member to Member on this [link](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-and-Migration)
+
 ## Requirements
 * WCO UID
 * Member UID: where the site is to be transfer
