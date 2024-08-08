@@ -52,4 +52,4 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
 * "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Fixed]
 
-* If with store, request sa Duda support na ipatanggal ang store
+* [For downgrade from with eComm to free] If with store, request sa Duda support na ipatanggal ang store
