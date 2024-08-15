@@ -1,4 +1,4 @@
-### No published site
+### Without published site
 * Step 1: Remove site permission for member(and WCO if necessary) using UUID via Duda API
 * Step 2: Delete member in console
    * Create backup
@@ -6,7 +6,7 @@
 * Step 3: Delete customer in Stripe
 * Step 4: Delete client via email in Maweb Duda dashboard https://prnt.sc/qX1_Y9Q0zC0u
 
-### Has published site
+### With published site
 * Step 1: Cancel Subscription on Stripe to unpublished the site and remove the subscription to the current owner
   * In Firebase, get the subscription ID of member site owner
   * In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
