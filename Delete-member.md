@@ -5,7 +5,7 @@
 
 ### Without published site
 * Step 1: Remove site permission for member(and WCO if necessary) using UUID via Duda API
-* Step 2: Delete member in console
+* Step 2: Removing member in console
    * Create backup
    * Delete member node and in 'Authentication'
 * Step 3: Delete customer in Stripe
