@@ -1,3 +1,8 @@
+### Requirements
+* WCO UID
+* Member UID
+* Site name
+
 ### Without published site
 * Step 1: Remove site permission for member(and WCO if necessary) using UUID via Duda API
 * Step 2: Delete member in console
