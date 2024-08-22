@@ -18,7 +18,7 @@
 
 * Remove products (Stripe/Firebase Node)
    * Delete product node
-   * Get client name on console and Search on stripe then delete all the products
+   * Get client distributor ID on console and Search on stripe then delete all the products
 
       ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset3.JPG)
       ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset4.JPG)
