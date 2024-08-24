@@ -48,7 +48,7 @@
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset13.JPG)
 
 
-* Remove all accounts/clients associated with WCO – Firebase
+* Remove all accounts/clients associated with WCO – Firebase, Stripe and in Duda
    * Delete Authentication to avoid login, get email on firebase client nodes and search on Firebase Auth then remove the account
 
       ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset9.JPG)
