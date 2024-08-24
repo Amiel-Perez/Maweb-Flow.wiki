@@ -62,10 +62,11 @@
    * Reference: https://github.com/darrielmeralles/Maweb-Flow/wiki/Partner-Creation
 * Wait for the referral code from the client after activating their products
 * Add Members Account through WCO referral link – All Access Site
-   * Set initial password
+   * Set initial password. Save the email and password and provide to the SA
    * Site Migration (If there are sites)
    * Backup and replace WCO data in WCO Airtable (WCO Accounts Table)
-   * Retain the creation date
+   * Retain the creation date of WCO
+
 
 
 
