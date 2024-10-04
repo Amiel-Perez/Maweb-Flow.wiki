@@ -27,4 +27,5 @@
 * Remove member account node [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
+* Delete email [DUDA]
 * Ask for the payload and rerun via WCO account creation [POSTMAN]
