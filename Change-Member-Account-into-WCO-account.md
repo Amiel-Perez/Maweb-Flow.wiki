@@ -18,14 +18,12 @@
      * Inform SA that we will cancel the subscription of the site
      * Add metadata on the coupon [cancelled_by : "EDITOR"]
      * Canceled the coupon
-      * Remove Site Permission on both WCO and Member
-      * Do [Site Transfer Migration](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-Migration) once the partner created and has member 
+      * Remove Site Permission on both WCO and Member 
    * If No
       * Remove Site Permission on both WCO and Member
-      * Do [Site Transfer Migration](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-Migration) once the partner created and has member approve by the partner
-* Migrate the site
 * Remove member account node [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
 * Delete email [DUDA]
 * Ask for the payload and rerun via WCO account creation [POSTMAN]
+* Do [Site Transfer Migration](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-Migration) once the partner created and has member approve by the partner
