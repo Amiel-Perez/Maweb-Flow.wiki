@@ -26,4 +26,4 @@
 * Delete customer [STRIPE]
 * Delete email [DUDA]
 * Ask for the payload and rerun via WCO account creation [POSTMAN]
-* Do [Site Transfer Migration](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-Migration) once the partner created and has member approve by the partner
+* Do [Site Transfer Migration](https://github.com/darrielmeralles/Maweb-Flow/wiki/Site-Transfer-and-Migration) once the partner created and has member approve by the partner
