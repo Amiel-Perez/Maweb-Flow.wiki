@@ -11,3 +11,4 @@
     * Go to webcentersglobal.tech on DUDA's dashboard
     * Get and copy the code on the body-end.html (along with google translate script)
     * Paste the code on the body-end.html of the provide site
+    * Add the site alias and check the "Deployed" field on the Shop.com Merchants table
