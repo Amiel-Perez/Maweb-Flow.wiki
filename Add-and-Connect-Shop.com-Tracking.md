@@ -10,5 +10,5 @@
   * If it exist, do this:
     * Go to [webcentersglobal.tech](https://my.duda.co/home/site/629f1821/home) on DUDA's dashboard
     * Get and copy the code on the body-end.html (along with google translate script)
-    * Paste the code on the body-end.html of the provide site
+    * Paste the code on the body-end.html of the provided site
     * Add the site alias and check the "Deployed" field on the Shop.com Merchants table
