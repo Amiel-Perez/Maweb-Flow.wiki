@@ -8,7 +8,7 @@
 * Firebase Backup Database
 
 ## Cancel subscription and removing member details
-# Without subscription or published site
+### Without subscription or published site
 * Step 1: Remove site permission and remove site node in the console from member and WCO
 * Step 2: Delete member email in Authentication
 * Step 3: Delete member email in Stripe customer
@@ -16,7 +16,7 @@
 
 <br></br>
 
-# With subscription or published site
+### With subscription or published site
 * Step 1: Cancel Subscription on Stripe to unpublished the site and  remove the subscription to the current owner
   * In Firebase, get the subscription ID of member site owner
   * In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
