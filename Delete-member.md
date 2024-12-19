@@ -16,7 +16,7 @@
   * In Firebase, get the subscription ID of member site owner
   * In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
   * Unpublish via Duda API and then double check the website status
-* Step 2: Follow steps from 'No published site' section above
+* Step 2: Follow steps from 'Without published site' section above
 
 
 
