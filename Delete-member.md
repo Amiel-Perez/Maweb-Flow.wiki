@@ -5,9 +5,9 @@
 
 ### Without published site
 * Step 1: Remove site permission for member(and WCO if necessary) using UUID via Duda API
-* Step 2: Removing member in console
-   * Create backup
-   * Delete member node and in 'Authentication'
+* Step 2: Removing member in Firebase
+   * Create backup and remove member node in RDB
+   * Delete member email in 'Authentication'
 * Step 3: Delete customer in Stripe
 * Step 4: Delete client via email in Maweb Duda dashboard https://prnt.sc/qX1_Y9Q0zC0u
 
