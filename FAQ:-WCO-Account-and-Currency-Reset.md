@@ -4,6 +4,7 @@
 # Without Subscriptions or checkout session
 
 ## Steps
+* Inform SA that the account will be temporarily disabled until products are removed
 * Backup Database - Firebase
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/currency-reset6.JPG)
