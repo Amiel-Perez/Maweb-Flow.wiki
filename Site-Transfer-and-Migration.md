@@ -3,7 +3,7 @@
 * Member UID
 
 ### Application
-* Webcenter: https://www.webcenter.tech/tools/migration.html
+* Webcenter: https://www.webcenter.tech/admin/migration/
 * PWD: Developer123!
 
 # Migration
