@@ -33,7 +33,7 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 ## Fields
 * "userUID": memberUID
 * "site_name": "07f15f58"
-* "product_code": Code: init.php[Target],
+* "product_code": Code: custom-function.php[Target],
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-40.JPG)
 
