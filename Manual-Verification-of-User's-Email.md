@@ -4,6 +4,7 @@
 ## Steps
 * Create a .php file along side of init.php
 * Paste the code below and change the UUID
+* Click 'F5' key to run
 
 ```php
 <?php
