@@ -29,6 +29,7 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
 ## Steps
 * Fill out the body using clients and subscription info and run in the postman
+* Make sure to check the current plan and whether the site has a Store so you can determine the correct product code to use. For example, 18** for Third-party Store and 48** for Native Store)
 
 ## Fields
 * "userUID": memberUID
