@@ -1,6 +1,6 @@
 ## Requirements
 * SA guaranteed that the email is legitimate 
-* WCO UID
+* UID
 ## Steps
 * Create a .php file along side of init.php
 * Paste the code below and change the UUID
