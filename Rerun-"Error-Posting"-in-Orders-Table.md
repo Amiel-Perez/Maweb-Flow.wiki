@@ -15,6 +15,7 @@
   * Paste the response object to the body request of the Orders API (Update Website Subscription Under Webcenter Owner)
     * Change the proper value of "billCnty", "countryCode", "homeCountry"
     * Then click 'Send'
+* Check the response
   * If the response says that it is already exist, change the number next to the dash in the invNumber key
     * Any error aside from this, please reach out to Sir Glenn.
   * If response is successful then, change the "status" in the Airtable to "Posted"
