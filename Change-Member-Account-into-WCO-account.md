@@ -22,6 +22,7 @@
    * If No
       * Remove Site Permission on both WCO and Member
 * Remove member account node [FIREBASE]
+* Remove member UID node in user reference [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
 * Delete email [DUDA]
