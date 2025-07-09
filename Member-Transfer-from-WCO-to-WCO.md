@@ -10,9 +10,10 @@
 ## Cancel subscription and removing member details
 ### Without subscription or published site
 * Step 1: Remove site permission and remove member node in the console from member and WCO
-* Step 2: Delete member email in Authentication
-* Step 3: Delete member email in Stripe customer
-* Step 4: Delete member email in DUDA
+* Step 2: Remove member UID node in the user reference in Firebase
+* Step 3: Delete member email in Authentication
+* Step 4: Delete member email in Stripe customer
+* Step 5: Delete member email in DUDA
 
 <br></br>
 
