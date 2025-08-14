@@ -6,8 +6,10 @@
 ## Steps
 * Create backup [FIREBASE]
 * Remove yung member account node [FIREBASE]
+* Remove yung member user reference node sa shard 1 or sa user reference shard [FIREBASE]
 * Delete account in Authentication [FIREBASE]
 * Delete customer [STRIPE]
+* Delete account [DUDA]
 * Ask for the payload and rerun via WCO account creation [POSTMAN]
 
 # With Sites
