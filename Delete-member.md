@@ -10,7 +10,7 @@
    * Create backup and remove member node in RDB
    * Delete member email in 'Authentication'
 * Step 3: Delete customer in Stripe
-* Step 4: Delete client via email in Maweb Duda dashboard https://prnt.sc/qX1_Y9Q0zC0u
+* Step 4: Delete client using the UUID in Maweb Duda dashboard https://prnt.sc/qX1_Y9Q0zC0u
 
 ### With published site
 * Step 1: Cancel Subscription on Stripe to unpublished the site and remove the subscription to the current owner
