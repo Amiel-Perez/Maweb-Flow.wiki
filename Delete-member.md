@@ -4,6 +4,7 @@
 * Site name
 
 ### Without published site
+* If the member doesn't have a site, proceed with the Step 2
 * Step 1: Remove site permission for member(and WCO if necessary) using UUID via Duda API
 * Step 2: Removing member in Firebase
    * Create backup and remove member node in RDB
