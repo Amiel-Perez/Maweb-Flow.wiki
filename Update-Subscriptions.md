@@ -41,6 +41,8 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 * "product_name": Code: products.js [Target],
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-41.JPG)
+ * Alternatively, you check the product_nickname key of the target plan under the WCO's activated product node 
+   ![image](<img width="857" height="432" alt="image" src="https://github.com/user-attachments/assets/aa42ff4d-d0f5-4d91-b9b0-8f355e2c23ca" />)
 
 * "external_uid": WCO UID,
 * "subscription_id": Stripe[Current],
