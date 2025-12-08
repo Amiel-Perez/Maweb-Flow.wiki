@@ -23,6 +23,7 @@
   * In Stripe, search for the subscription ID, select the Subscription result, add metadata on the active subscription [cancelled_by : "EDITOR"] and go to Actions > Cancel subscription
   * Unpublish via Duda API and then double check the website status
 * Step 2: Remove site permission and remove member node in the console from member and WCO
+* Step 3: Delete member UID in userReference
 * Step 3: Delete member email in Authentication
 * Step 4: Delete member email in Stripe customer
 * Step 5: Delete member email in DUDA
