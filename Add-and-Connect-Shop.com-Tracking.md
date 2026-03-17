@@ -9,6 +9,8 @@
   * If it doesn't exist, tell the SA that Shop.com haven't added it yet 
   * If it exist, do this:
     * Change its status value to "In-Progress"
+    * Get and copy the site alias and input it to the siteName column
+    * Search the site alias on the Duda dashboard
     * Get and copy the SHOP.COM Tracker [here](https://codefile.io/f/23xnlkfsnq) or check the code below
     * Paste the code on the body-end.html of the provided site
     * Add the site alias and change the status to "Code Deployed"
