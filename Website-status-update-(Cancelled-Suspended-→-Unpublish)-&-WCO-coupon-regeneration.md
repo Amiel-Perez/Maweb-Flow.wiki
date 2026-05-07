@@ -2,9 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head>
 
-
-
-<hr>
 <h2>For Solution Analysts</h2>
 <h3>What is this concern about?</h3>
 <p>A customer requested two things: (1) their website, which currently shows a <strong>Cancelled</strong> status, needs to be changed to <strong>Unpublished</strong> so they can republish it themselves, and (2) a new WCO coupon code needs to be generated for their account. At the moment, SAs cannot change website statuses directly — this goes to engineering. Coupon regeneration also goes through engineering for now.</p>
@@ -43,8 +40,8 @@
 <p><em>(Fill this in after resolution.)</em></p>
 <p>The website status was updated from Cancelled to Unpublished, allowing the customer to republish on their end. A new WCO coupon code was generated and provided to the SA to relay to the customer. The old coupon was deleted prior to generating the new one.</p>
 <hr>
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Engineer details&lt;/strong&gt; — click to expand&lt;/summary&gt;
+<details>
+<summary><strong>Engineer details</strong> — click to expand</summary>
 <hr>
 <h2>For Engineers</h2>
 <h3>Requirements &amp; context</h3>
