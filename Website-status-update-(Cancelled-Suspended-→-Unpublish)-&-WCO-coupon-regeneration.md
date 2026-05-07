@@ -1,15 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><html><head></head>
 
-Field | Details
--- | --
-Document ID | CSD-2025-001
-Discord post | (paste forum thread URL)
-Reported by (SA) | (SA name) · YYYY-MM-DD
-Resolved by (Engineer) | (Engineer name) · YYYY-MM-DD
-Status | Resolved
-Type | Config / Data
 
 
 <hr>
