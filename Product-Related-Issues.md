@@ -11,7 +11,7 @@
 ## Reason: 
 * Client refreshed/reload the dashboard while all 12 default products didn't load completely
 
-## Steps
+## Steps [Deprecated]
 * Check products on Firebase if 12 products are existed https://prnt.sc/5-WzDkCbYInZ
 * Inform the SA that we will delete all the products on Firebase and Stripe
 * Delete products node on Firebase and Stripe
