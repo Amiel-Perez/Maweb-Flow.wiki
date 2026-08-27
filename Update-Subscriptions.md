@@ -53,6 +53,6 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 
    ![image](https://irt-cdn.multiscreensite.com/5262533d8aca4c75a073f9131045178a/dms3rep/multi/maweb-43.JPG)
 
-* "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Fixed]
+* "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Either Global or Taiwan depends where the account is created]
 
 * [For downgrade from with eComm to free] If with store, request sa Duda support na ipatanggal ang store
