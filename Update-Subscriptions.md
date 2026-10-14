@@ -56,3 +56,36 @@ curl --location 'https://www.webcenter.tech/modulesrc/php/actions.php' \
 * "stripe_account":"acct_1NR5nPI4tMtFxQqW" [Either Global or Taiwan depends where the account is created]
 
 * [For downgrade from with eComm to free] If with store, request sa Duda support na ipatanggal ang store
+
+
+//Ecomm Type
+18 third-party
+48 native
+
+//Hosting
+Basic = A
+Standard = B
+Managed = C
+
+//Ecomm
+Standard = 03
+Advanced = 04
+Elite = 05
+
+Oasis Monthly Hosting - Basic
+Oasis Monthly Hosting - Basic + Ecomm Standard
+Oasis Monthly Hosting - Basic + Ecomm Advanced
+Oasis Monthly Hosting - Basic + Ecomm Elite
+
+Oasis Monthly Hosting - Standard
+Oasis Monthly Hosting - Standard + Ecomm Standard
+Oasis Monthly Hosting - Standard + Ecomm Advanced
+Oasis Monthly Hosting - Standard + Ecomm Elite
+
+Oasis Monthly Hosting - Managed
+Oasis Monthly Hosting - Managed + Ecomm Standard
+Oasis Monthly Hosting - Managed + Ecomm Advanced
+Oasis Monthly Hosting - Managed + Ecomm Elite
+
+
+Sample Product Code: A4802
