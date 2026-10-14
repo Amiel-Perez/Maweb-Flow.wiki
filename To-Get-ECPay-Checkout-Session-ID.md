@@ -1,5 +1,3 @@
-# To Get ECPay Checkout Session ID
-
 1. paste the code to test.php
 2. install to project/modulesrc/php "composer require ecpay/sdk"
 3. replace hashKey, hashIv, merchantId and merchantTradeNo
